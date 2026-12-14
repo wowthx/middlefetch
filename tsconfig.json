@@ -4,6 +4,7 @@
     "target": "esnext",
     "module": "nodenext",
     "moduleResolution": "NodeNext",
+    "rootDir": "./src",
     "outDir": "./lib/",
     "declarationDir": "./lib",
     "strict": true,

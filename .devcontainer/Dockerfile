@@ -1,1 +1,1 @@
-FROM node:22 AS dev
+FROM node:26 AS dev
